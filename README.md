@@ -1,3 +1,10 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-profile/assets/knowledge-graph-dark.svg">
+  <img src="github-profile/assets/knowledge-graph-light.svg" width="100%" alt="Semantic Knowledge Graph for Deep Bhingradiya (AI Engineer) modeling Hybrid Graph-Vector RAG, Ontology-Driven GraphRAG, Neo4j, Cypher, Stardog, Fluree, TopQuadrant, RDF, OWL, RDFS, SHACL, SPARQL, Azure AI Search, Azure OpenAI, LangChain, and RAGAS.">
+</picture>
+
 # Deep Bhingradiya
 
 `AI Engineer` · **Knowledge Graphs · Semantic Ontologies · Hybrid Graph-Vector RAG** · [LinkedIn](https://www.linkedin.com/in/deep-bhingradiya)
